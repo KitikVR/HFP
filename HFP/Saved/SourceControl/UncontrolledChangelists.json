@@ -1,0 +1,22 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"D:/UE5PROJECTS/HFP/Content/StarterContent/Architecture/Floor_400x400.uasset",
+				"D:/UE5PROJECTS/HFP/Content/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.uasset",
+				"D:/UE5PROJECTS/HFP/Content/WB/Player_WB.uasset",
+				"D:/UE5PROJECTS/HFP/Content/ThirdPerson/Input/Actions/IA_Crouch.uasset",
+				"D:/UE5PROJECTS/HFP/Content/WB/images/UI_Cursor.uasset",
+				"D:/UE5PROJECTS/HFP/Content/ThirdPerson/Input/IMC_Default.uasset",
+				"D:/UE5PROJECTS/HFP/Content/__ExternalActors__/ThirdPerson/Maps/ThirdPersonMap/B/AV/QRI2VYWGTGNS770DLN1KN4.uasset",
+				"D:/UE5PROJECTS/HFP/Content/__ExternalActors__/ThirdPerson/Maps/ThirdPersonMap/1/HL/XWFFRCIJ8QK4NRO30ALA6J.uasset",
+				"D:/UE5PROJECTS/HFP/Content/__ExternalActors__/ThirdPerson/Maps/ThirdPersonMap/5/7E/BEYC27T14FHBU6LF2F60RR.uasset",
+				"D:/UE5PROJECTS/HFP/Content/__ExternalActors__/ThirdPerson/Maps/ThirdPersonMap/E/8O/GK06JAEJ82TQ0GA2QB0DJG.uasset",
+				"D:/UE5PROJECTS/HFP/Content/Levels/L_Test.umap"
+			]
+		}
+	]
+}
